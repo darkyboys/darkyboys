@@ -14,6 +14,9 @@ My Main goal is to provide **free** & **Open-Source** + **Completly Private** pr
 ## 🤝🏻Currently Working For ?
 I am currently working as an **independent-developer** who knows how Computers and Programming languages works at the most fundamental level and a short history for this is that i just wanted to make games like free-fire which i was not allowed to play in my home by my parents so i was curious about how things works together and this curosity drove me to this place where a kid having fear of creating a folder in windows now uses **Arch Linux** for getting maximum control over his system and i just want to give people things i didn't got for free and i have learnt everything from computer programming and how things wotrks together by-self, I didn't took any courses or institutions for learning just my curosity drove me to this point of skills and side-by-side i am also a youtuber with having experience of youtube of over 3 years.
 
+## My Stats
+![Darkyboys github stats](https://github-readme-stats.vercel.app/api?username=darkyboys&show_icons=true&theme=radical)
+
 ## 📚Education & Qualifications
 As the resident of India i have the following educations qualifications
  - Class X(10th) from CBSE Board - Evergreen Public School
