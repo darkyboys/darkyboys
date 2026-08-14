@@ -1,6 +1,6 @@
 # Hi there 👋 I'm Tanishq
 
-I'm a **Computer Engineering student and self-taught developer** interested in low-level and systems programming, open-source software, developer tools, and game development.
+I'm a **Computer Engineering student and self-taught developer** who has been programming from the age of 12 (Primarily in C++) and interested in low-level and systems programming, open-source software, developer tools, and game development.
 
 I primarily work with **C/C++**, but I've also built projects using JavaScript, Python, Java, C#, GDScript, and other languages.
 
