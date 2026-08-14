@@ -1,63 +1,85 @@
-## Hi there 👋
-This is darkyboi, A Computer Expert and a person who loves **low-level** and **mid-level** programming and even developed a **Custom Programming Language** just for learning by self and fun, I have also created **Virtual File-System** and a lot of the exeicing projects which now i want to contribute to the **Open-Source** community for free and as a source of learning for others.
+# Hi there 👋 I'm Tanishq
 
-I also have learnt a lot of programming languages such as : **C/C++**, **JavaScript**, **GDScript**, **GDShader**, **GLSL**, **Python**, **Ruby** and even more which now i can't remember, And from these i mostly codes in **C++** with some parts in **C** because these languages are my favourite and allows me to write almost everything i want from a **Simple-Console-Application** to a **Complex-GUI-Based** Programs. For Speedy development i also uses **AI** in some areas like for writting simple scripts for saving a lot of development time.
+I'm a **Computer Engineering student and self-taught developer** interested in low-level and systems programming, open-source software, developer tools, and game development.
 
-**Now i will seperate information about me in different sections through headings**
+I primarily work with **C/C++**, but I've also built projects using JavaScript, Python, Java, C#, GDScript, and other languages.
 
-## 🎟️Hobby & Intrests
-My hobby is **low** to **mid-level** programming and i am really intrested to find an oppourtunity for **Collaboration** with other developers , Specifically to the **Open-Source** Community & **Linux Community**.
+I enjoy understanding how software works internally and building things from the ground up — from command-line utilities and libraries to programming languages, build systems, games, and experimental systems software.
 
-## 📃Goals
-My Main goal is to provide **free** & **Open-Source** + **Completly Private** programs for others to use and get value, I Want to eliminate the need of **paid** softwares and not private softwares for everyone, And as an **Arch Linux** user i want to make Linux Community a giant community or at-the-least a community where security & freedom is much more respected. Also i wants to educate innocent peoples about , Malwares and Silent Attacks and how different things in computer system works together.
+## 🛠️ What I Build
 
-## 🤝🏻Currently Working For ?
-I am currently working as an **independent-developer** who knows how Computers and Programming languages works at the most fundamental level and a short history for this is that i just wanted to make games like free-fire which i was not allowed to play in my home by my parents so i was curious about how things works together and this curosity drove me to this place where a kid having fear of creating a folder in windows now uses **Arch Linux** for getting maximum control over his system and i just want to give people things i didn't got for free and i have learnt everything from computer programming and how things wotrks together by-self, I didn't took any courses or institutions for learning just my curosity drove me to this point of skills and side-by-side i am also a youtuber with having experience of youtube of over 3 years.
+* **C/C++ software and libraries**
+* Developer tools and build systems
+* Programming languages, interpreters and transpilers
+* Virtual machines and emulators
+* Linux utilities and system software
+* Games and game-development tools
+* Web applications and frontend projects
+* Game modifications and extensions
+* Open-source creative tools and resources
 
-## My Stats
-![Darkyboys github stats](https://github-readme-stats.vercel.app/api?username=darkyboys&show_icons=true&theme=radical)
+## 🚀 Featured Projects
 
-## 📚Education & Qualifications
-As the resident of India i have the following educations qualifications
- - Class X(10th) from CBSE Board - Evergreen Public School
- - Diploma In Computer Engineering By DSEU (Currently Pursuring)
+Some of the projects I've worked on:
 
-## 🎫Skills Mastery
-i Can't say i have mastered these skills or not but i have the following skills
- - Porgramming In Various Languages
- - Web Development - Full Stack
- - Operating System Development
- - Virtual Machienes
- - AI Cores even tried to build a custom chatBOT From Scratch
- - Using AI For day-to-day tasks in programming and production
- - Graphics Design with GIMP & InkScape (Intermediate)
- - Video Editing with KdenLive
- - Creating System Utilities For Linux
- - Computer Assembly & Fault Detection
- - Computer Hardware In Depth
- - Basic Electronics Limited To Computer Hardware
- - System Level Programming With x86 Assembly
+* **gdbs** — An open-source build system for C/C++ projects with dynamic threaded execution.
+* **origami** — An embeddable programming language for C++ projects, designed around simplicity and modability.
+* **gscxx** — A C++ text-processing library focused on efficient containers and types for text and file content.
+* **xlut.ext** — An open-source C++ tool for creating LUTs from original and graded images.
+* **xlut.gen-web** — A browser-based LUT generation and selective color-grading tool.
+* **Drunk-Driving-Simulator** — An open-source game developed with Godot.
+* **llama-api.js** — An open-source JavaScript interface for communicating with llama.cpp's server through an OpenAI-style API.
 
-**Current Age: 16** <br>
-**Gender: Male** <br>
-**Name: Annonymous** <br> 
-**Github User: darkyboys** <br>
-**Source Of Learning: Self-Learnt From Social Media And Internet** <br>
-**React me on: https://github.com/darkyboys/** <br>
+See more projects on my **GitHub repositories**.
 
-### 🙏🏻Thanks For Visiting And Giving Your Time
-Hope you have a good day/night
-<!--
-**darkyboys/darkyboys** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 💻 Technologies
 
-Here are some ideas to get you started:
+### Primary
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+C / C++ · STL · Git · Linux
+
+### Web
+
+HTML · CSS · JavaScript
+
+### Other Languages
+
+Python · Java · C# · GDScript · GLSL · GDShader
+
+### Areas of Interest
+
+Systems Programming · Developer Tools · Open Source · Game Development · Programming Languages · Linux · Graphics
+
+## 🌱 Open Source
+
+I build and share software under open-source licenses whenever possible, with the goal of making useful tools and learning resources freely available to others.
+
+I'm particularly interested in collaborating with developers working on **open-source software, Linux, systems programming, and developer tools**.
+
+## 🎓 Education
+
+**Diploma in Computer Engineering — Delhi Skill and Entrepreneurship University (DSEU)**
+Currently pursuing
+
+**Class X — CBSE**
+
+## 💼 Experience
+
+**DUCAT, Noida — AWS Internship / Training**
+2025 · One-Day Internship
+
+Gained introductory practical experience with cloud computing and AWS services including EC2 and S3, along with fundamentals of cloud infrastructure, storage, networking, virtual servers, and basic deployment.
+
+## 📚 Learning
+
+Most of my programming knowledge has come through **self-directed learning, experimentation, documentation, open-source projects, and building things myself**.
+
+I enjoy learning by taking an idea and turning it into a working implementation.
+
+## 📫 Find Me
+
+* GitHub: https://github.com/darkyboys
+* Portfolio: Coming soon
+* LinkedIn: Add if available
+
+Thanks for visiting! 👋
