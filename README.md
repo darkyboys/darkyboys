@@ -79,7 +79,5 @@ I enjoy learning by taking an idea and turning it into a working implementation.
 ## 📫 Find Me
 
 * GitHub: https://github.com/darkyboys
-* Portfolio: Coming soon
-* LinkedIn: Add if available
 
 Thanks for visiting! 👋
